@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:25:33.131Z",
+ "generatedAt": "2026-12-30T10:14:57.795Z",
  "root": "/Projets/Bilan annuel ACI 2026-2027",
  "folders": [
   {
@@ -21,36 +21,51 @@
    "lignes": [
     "40"
    ],
-   "count": 1,
+   "count": 2,
    "mtime": "2026-12-30T08:57:40.000Z",
    "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F3%20-%20Parcours%20de%20soins%2FE",
    "h": [
-    "746fbedbfb6e"
+    "746fbedbfb6e",
+    "7a58ec53f9e1"
    ]
   },
   {
-   "path": "4 - Prévention",
-   "label": "4 - Prévention",
-   "lignes": [],
-   "count": 4,
-   "mtime": "2026-11-06T21:21:42.000Z",
-   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F4%20-%20Pr%C3%A9vention",
-   "h": [
-    "0e04a68aa58f",
-    "5fb3d40cbc56",
-    "7a58ec53f9e1",
-    "c02aaa4c0fdf"
-   ]
-  },
-  {
-   "path": "6 - Accompagnement des professionnels de santé",
-   "label": "6 - Accompagnement des professionnels de santé",
-   "lignes": [],
+   "path": "3 - Parcours de soins/G",
+   "label": "3 - Parcours de soins / G",
+   "lignes": [
+    "42"
+   ],
    "count": 1,
-   "mtime": "2026-11-06T21:29:26.000Z",
-   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F6%20-%20Accompagnement%20des%20professionnels%20de%20sant%C3%A9",
+   "mtime": "2026-11-06T21:11:13.000Z",
+   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F3%20-%20Parcours%20de%20soins%2FG",
    "h": [
-    "8735fc1c09c9"
+    "5fb3d40cbc56"
+   ]
+  },
+  {
+   "path": "4 - Prévention/E",
+   "label": "4 - Prévention / E",
+   "lignes": [
+    "51"
+   ],
+   "count": 1,
+   "mtime": "2026-12-30T10:10:36.000Z",
+   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F4%20-%20Pr%C3%A9vention%2FE",
+   "h": [
+    "0e04a68aa58f"
+   ]
+  },
+  {
+   "path": "5 - Amélioration de la qualité et de la pertinence des soins/D",
+   "label": "5 - Amélioration de la qualité et de la pertinence des soins / D",
+   "lignes": [
+    "57"
+   ],
+   "count": 1,
+   "mtime": "2026-11-06T20:52:37.000Z",
+   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F5%20-%20Am%C3%A9lioration%20de%20la%20qualit%C3%A9%20et%20de%20la%20pertinence%20des%20soins%2FD",
+   "h": [
+    "c02aaa4c0fdf"
    ]
   },
   {
@@ -65,16 +80,20 @@
    "h": [
     "aee57b794b35"
    ]
-  }
- ],
- "orphans": [
-  {
-   "label": "4 - Prévention",
-   "files": 4
   },
   {
-   "label": "6 - Accompagnement des professionnels de santé",
-   "files": 1
+   "path": "6 - Accompagnement des professionnels de santé/C",
+   "label": "6 - Accompagnement des professionnels de santé / C",
+   "lignes": [
+    "64"
+   ],
+   "count": 1,
+   "mtime": "2026-11-06T21:29:26.000Z",
+   "url": "https://cptsartoislys-cloud.plexus-sante.fr/apps/files/?dir=%2FProjets%2FBilan%20annuel%20ACI%202026-2027%2F6%20-%20Accompagnement%20des%20professionnels%20de%20sant%C3%A9%2FC",
+   "h": [
+    "8735fc1c09c9"
+   ]
   }
- ]
+ ],
+ "orphans": []
 }
