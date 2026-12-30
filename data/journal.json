@@ -1,1 +1,23 @@
-{}
+{
+ "j_new_21002da49f22": {
+  "ligne": "22",
+  "kind": "piece",
+  "texte": "1 nouveau fichier détecté dans le dossier Plexus (1 - Accès aux soins / A)",
+  "at": "2026-12-30T09:25:33.131Z",
+  "by": "synchro-plexus"
+ },
+ "j_new_c721142e42d8": {
+  "ligne": "40",
+  "kind": "piece",
+  "texte": "1 nouveau fichier détecté dans le dossier Plexus (3 - Parcours de soins / E)",
+  "at": "2026-12-30T09:25:33.131Z",
+  "by": "synchro-plexus"
+ },
+ "j_new_c0dc65980414": {
+  "ligne": "62",
+  "kind": "piece",
+  "texte": "1 nouveau fichier détecté dans le dossier Plexus (6 - Accompagnement des professionnels de santé / A)",
+  "at": "2026-12-30T09:25:33.131Z",
+  "by": "synchro-plexus"
+ }
+}
